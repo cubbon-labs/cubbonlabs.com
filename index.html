@@ -24,9 +24,8 @@
   .hero{padding:72px 0 56px}
   .hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.1;letter-spacing:-.03em;margin:0 0 18px;text-wrap:balance}
   .hero p{font-size:19px;color:var(--muted);max-width:840px;margin:0}
-  .hero .cta{margin-top:24px}
-  .hero .cta a{font-weight:600;color:var(--accent);text-decoration:none}
-  .hero .cta a:hover{text-decoration:underline}
+  .hero .cta{margin-top:24px;color:var(--fg)}
+  .email{font-weight:600;color:var(--accent);user-select:all}
   .eyebrow{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:18px}
   h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 20px;font-weight:600}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:72px}
@@ -56,7 +55,7 @@
       <a href="#services">Services</a>
       <a href="#products">Products</a>
       <a href="#about">About</a>
-      <a href="mailto:support@cubbonlabs.com">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -64,7 +63,7 @@
     <span class="eyebrow">Consulting · Products</span>
     <h1>Fintech and blockchain professionals.</h1>
     <p>Cubbon Labs advises companies and individuals on blockchains and fintech: consulting, business and technology. We are passionate about cryptography and finance, and we build products we use every day.</p>
-    <p class="cta"><a href="mailto:support@cubbonlabs.com">Talk to us →</a></p>
+    <p class="cta">Talk to us: <span class="email">support@cubbonlabs.com</span></p>
   </section>
 
   <section id="services">
@@ -117,10 +116,11 @@
   </section>
 
   <section id="about" class="about">
+    <a id="contact"></a>
     <div>
       <h2>About</h2>
       <p>Cubbon Labs is a team of fintech and blockchain professionals. We provide consulting, business and technology advice to companies and users working with blockchains and fintech, and we are the parent company behind Finport and TechShorts.</p>
-      <p>Questions or support: <a href="mailto:support@cubbonlabs.com">support@cubbonlabs.com</a>.</p>
+      <p>Contact and support: <span class="email">support@cubbonlabs.com</span></p>
     </div>
     <div>
       <h2>Principles</h2>
@@ -132,7 +132,7 @@
 
   <footer>
     <span>© 2026 Cubbon Labs</span>
-    <span><a href="mailto:support@cubbonlabs.com">support@cubbonlabs.com</a> · <a href="https://finport.one">Finport</a> · <a href="https://finport.one/privacy">Privacy</a></span>
+    <span>support@cubbonlabs.com · <a href="https://finport.one">Finport</a> · <a href="https://finport.one/privacy">Privacy</a></span>
   </footer>
 </div>
 </body>
