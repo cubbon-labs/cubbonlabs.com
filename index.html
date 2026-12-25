@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubbon Labs</title>
+<meta name="description" content="Cubbon Labs builds small, careful software: Finport, a private portfolio tracker, and TechShorts, tech news in 60 words.">
+<meta property="og:title" content="Cubbon Labs">
+<meta property="og:description" content="Small, careful software from Bangalore. Finport and TechShorts.">
+<meta property="og:url" content="https://cubbonlabs.com">
+<meta name="theme-color" content="#0f2a1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a1f'/%3E%3Ccircle cx='32' cy='28' r='14' fill='%2358b57c'/%3E%3Crect x='29' y='38' width='6' height='16' rx='3' fill='%2358b57c'/%3E%3C/svg%3E">
+<style>
+  :root{--bg:#f6f5f0;--fg:#17201b;--muted:#5d6a63;--line:#e2e1d9;--card:#fff;--accent:#1f6b43;--accent-2:#58b57c}
+  @media (prefers-color-scheme:dark){:root{--bg:#0e1411;--fg:#e9ede9;--muted:#9aa69f;--line:#1f2b25;--card:#131c17;--accent:#58b57c;--accent-2:#1f6b43}}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:28px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;text-decoration:none}
+  .brand svg{width:28px;height:28px}
+  nav a{margin-left:22px;color:var(--muted);text-decoration:none;font-size:15px}
+  nav a:hover{color:var(--fg)}
+  .hero{padding:72px 0 56px}
+  .hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.03em;margin:0 0 20px;max-width:760px}
+  .hero p{font-size:19px;color:var(--muted);max-width:620px;margin:0}
+  .eyebrow{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:18px}
+  h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 20px;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:72px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-2px);border-color:var(--accent-2)}
+  .card .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .card h3{margin:0;font-size:24px;letter-spacing:-.02em}
+  .card p{margin:0;color:var(--muted)}
+  .card .go{margin-top:auto;font-weight:600;color:var(--accent)}
+  .card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+  .about{border-top:1px solid var(--line);padding:56px 0;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .about p{margin:0 0 14px;color:var(--muted)}
+  @media (max-width:720px){.about{grid-template-columns:1fr}}
+  footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+  footer a{text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f2a1f"/><circle cx="32" cy="28" r="14" fill="#58b57c"/><rect x="29" y="38" width="6" height="16" rx="3" fill="#58b57c"/></svg>
+      Cubbon Labs
+    </a>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="mailto:nikhil@cubbonlabs.com">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">Bangalore · est. 2026</span>
+    <h1>Small, careful software for money and news.</h1>
+    <p>Cubbon Labs is an independent studio. We build products we use every day, keep them simple, and treat your data as yours.</p>
+  </section>
+
+  <section id="products">
+    <h2>Products</h2>
+    <div class="grid">
+      <a class="card" href="https://finport.one">
+        <span class="k">Personal finance</span>
+        <h3>Finport</h3>
+        <p>Every investment in one private view: Solana wallets, brokers, US stocks, Indian mutual funds and property, with family sharing, move alerts and an AI adviser.</p>
+        <ul>
+          <li>Encrypted on your device; the server never sees your portfolio</li>
+          <li>Growth, returns, allocation and research in one place</li>
+          <li>Telegram trade notifications and emailed reports</li>
+        </ul>
+        <span class="go">finport.one →</span>
+      </a>
+      <a class="card" href="https://techshorts.app">
+        <span class="k">News</span>
+        <h3>TechShorts</h3>
+        <p>Technology news in about 60 words a story. AI, crypto, startups, gadgets, dev, security and big tech, updated around the clock.</p>
+        <ul>
+          <li>Pick your topics; read only what you care about</li>
+          <li>Every card links to the original source</li>
+          <li>No sign-up, no account, no ads</li>
+        </ul>
+        <span class="go">Get the app →</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <h2>About</h2>
+      <p>Cubbon Labs is named after Cubbon Park, the green centre of Bangalore. It is the parent company behind Finport and TechShorts.</p>
+    </div>
+    <div>
+      <h2>Principles</h2>
+      <p><strong>Private by default.</strong> We design so that we cannot read what we do not need to.</p>
+      <p><strong>Plain language.</strong> Products should explain themselves without jargon.</p>
+      <p><strong>Built to last.</strong> Few dependencies, boring infrastructure, honest numbers.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Cubbon Labs</span>
+    <span><a href="mailto:nikhil@cubbonlabs.com">nikhil@cubbonlabs.com</a> · <a href="https://finport.one">Finport</a> · <a href="https://finport.one/privacy">Privacy</a></span>
+  </footer>
+</div>
+</body>
+</html>
