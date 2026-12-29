@@ -1,6 +1,6 @@
-# cubbonlabs.com
+# cubbonworks.com
 
-Landing page for Cubbon Labs. Static `index.html`, served by GitHub Pages at the apex `cubbonlabs.com` (`CNAME`).
+Landing page for Cubbon Labs. Static `index.html`, served by GitHub Pages at the apex `cubbonworks.com` (`CNAME`).
 
 DNS (at Cloudflare, DNS-only / grey cloud so GitHub issues the certificate):
 
